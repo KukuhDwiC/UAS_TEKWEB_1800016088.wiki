@@ -85,3 +85,5 @@ All Hail, di pertemuan kali ini saya akan langkah langkah membuat aplikasi mengg
 ![](https://user-images.githubusercontent.com/62318114/88669347-5e4fdf80-d116-11ea-94a6-edfa3247c01e.png)
 
 ![](https://user-images.githubusercontent.com/62318114/88669352-5f810c80-d116-11ea-938d-396c6be1ddb6.png)
+
+### TERIMA KASIH
